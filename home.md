@@ -6,7 +6,7 @@
   * [輸出](#output)
   * [設定](#setting)
 * [快速操作說明](#qucikguide)
-  * [興誠科技 MarkingMate 格點校正法](#markingmate)
+  * [興誠科技 MarkingMate 格點校正法](#興誠科技-markingmate-格點校正法)
   * [北京金橙子 EzCad Excel 校正法](#ezcad)
   * [廈門達標 iMark 格點校正法](#imark)
   
