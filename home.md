@@ -84,7 +84,11 @@ SAM Light多點模式，直接輸出符合SAM Light校正用文字檔，可直�
 
 <h3 id="#markingmate">興誠科技 MarkingMate 格點校正法</h3>
 
-在MarkingMate中，待校正圖檔的格點座標有固定的排列方向，如果不確定雕刻出來的待校
+在*MarkingMate*中，待校正圖檔的格點座標有固定的排列方向。
+
+![MarkingMate格點法](uploads/7d5ad54724474d6191c5d586a32627a1/MarkingMate格點法.png)
+
+如果不確定雕刻出來的待校
 正圖檔排列方向，可在MarkingMate格點法校正內雕刻類型裡面勾選輸出文字，即可知道格
 點座標的排列順序。
 確認格點排列方向後使用影像編輯功能將待校正圖檔轉換至正確的位置，並校正整體圖像歪
