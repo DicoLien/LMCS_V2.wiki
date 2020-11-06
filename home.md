@@ -20,7 +20,7 @@
 >再使用本軟體前，我們已假設您對雷射振鏡雕刻系統有一定程度的了解。如果您不了解您的設備，請聯絡您的銷售或協力廠商來協助您。
 
 <h2 id="softwarefunctionexplanation">軟體各頁面功能解說</h2>
-<h2 id="imageprocess">影像處理</h2>
+<h2 id="影像處理">影像處理</h2>
 ![主視窗-影像處理](uploads/d52212b39a82d796bb6308128a2fe6f0/主視窗-影像處理.png)
 
 * 載入影像  
@@ -81,7 +81,7 @@ SAM Light多點模式，直接輸出符合SAM Light校正用文字檔，可直�
 * 搜尋引擎功能  
 預設為CPU模式。如果操作電腦上有支援OpenCL™之獨立顯示卡，可以選擇GPU，可減少系統在搜尋座標時的時間。
 
-<h2 id="markingmate">興誠科技 MarkingMate 格點校正法</h2>
+<h2 id="興誠科技-markingmate-格點校正法">興誠科技 MarkingMate 格點校正法</h2>
 在MarkingMate中，待校正圖檔的格點座標有固定的排列方向，如果不確定雕刻出來的待校
 正圖檔排列方向，可在MarkingMate格點法校正內雕刻類型裡面勾選輸出文字，即可知道格
 點座標的排列順序。
