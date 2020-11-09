@@ -50,7 +50,7 @@
 
 <h2 id="coords">座標</h2>
 
-![主視窗-座標](uploads/7f0e28d3aef8773f81ebc53d8bcd2a9d/coords.png)
+![主視窗-座標](uploads/7f0e28d3aef8773f81ebc53d8bcd2a9d/coords.jpg)
 * 座標列表功能  
 在點擊搜尋座標後，相關的座標紀錄會顯示在座標列表內。點選座標列表內任一座標即可在下方的放大視窗內觀看該座標的實際位置。
 * 座標控制功能  
