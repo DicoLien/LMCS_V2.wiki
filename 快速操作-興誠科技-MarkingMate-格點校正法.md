@@ -2,19 +2,19 @@
 
 在 **MarkingMate** 中，待校正圖檔的格點座標有固定的排列方向。
 
-![MarkingMate格點法](uploads/7d5ad54724474d6191c5d586a32627a1/MarkingMate格點法.png)
+![MarkingMate格點法](uploads/7d5ad54724474d6191c5d586a32627a1/MarkingMate-grid.jpg)
 
 如果不確定雕刻出來的待校正圖檔排列方向，可在MarkingMate格點法校正內雕刻類型裡面勾選輸出文字，即可知道格
 點座標的排列順序。
 
-![雕刻類型-輸出文字](uploads/bfa8abd193dc06cda01572929c4afec4/雕刻類型-輸出文字.png)
+![雕刻類型-輸出文字](uploads/bfa8abd193dc06cda01572929c4afec4/output-text.jpg)
 
 確認格點排列方向後使用影像編輯功能將待校正圖檔轉換至正確的位置，並校正整體圖像歪斜狀況。
 
-![旋轉前](uploads/c1824f64d5deeaf038ad210989651df4/旋轉前.jpg)
+![旋轉前](uploads/c1824f64d5deeaf038ad210989651df4/before-rotary.jpg)
 >**旋轉前**
 
-![旋轉後](uploads/3762d9f520f14f91df937b277f4709b1/旋轉後.png)
+![旋轉後](uploads/3762d9f520f14f91df937b277f4709b1/after-rotary.jpg)
 >**旋轉後**
  
 圖像歪斜校正後再確認格點座標總數是否與樣本點數總和相符，若不相符請依照實際情況增減座標數目。
