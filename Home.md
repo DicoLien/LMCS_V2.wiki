@@ -24,7 +24,7 @@
 
 <h3 id="影像處理">影像處理</h3>
 
-![主視窗-影像處理](uploads/d52212b39a82d796bb6308128a2fe6f0/main-imageprocess.png)
+![主視窗-影像處理](uploads/d52212b39a82d796bb6308128a2fe6f0/main-imageprocess.jpg)
 * 載入影像  
 載入待校正影像，支援bmp jpg jpeg png 等影像格式。
 * CCD 功能  
