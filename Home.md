@@ -36,7 +36,7 @@
 
 <h3 id="search">搜尋座標</h3>
 
-![主視窗-搜尋座標](uploads/35f4c48956e879758f8399622e3539cb/搜尋座標.png)
+![主視窗-搜尋座標](uploads/35f4c48956e879758f8399622e3539cb/searchcoords.jpg)
 * 輸入陣列數功能  
 如您的待校正圖檔的格點數為9x9=81點 ，請在陣列數內填入9即可。
 * 偵測模式功能  
@@ -50,7 +50,7 @@
 
 <h2 id="coords">座標</h2>
 
-![主視窗-座標](uploads/7f0e28d3aef8773f81ebc53d8bcd2a9d/座標.png)
+![主視窗-座標](uploads/7f0e28d3aef8773f81ebc53d8bcd2a9d/coords.png)
 * 座標列表功能  
 在點擊搜尋座標後，相關的座標紀錄會顯示在座標列表內。點選座標列表內任一座標即可在下方的放大視窗內觀看該座標的實際位置。
 * 座標控制功能  
@@ -61,7 +61,7 @@
 
 <h3 id="output">輸出</h3>
 
-![主視窗-輸出](uploads/dbf983c30088809d46399d46667472c3/輸出.png)
+![主視窗-輸出](uploads/dbf983c30088809d46399d46667472c3/output.jpg)
 * 排列方向功能  
 可依照各家雕刻軟體需要的排列方式將座標重新排列。
 * 尺寸校正功能  
@@ -74,7 +74,7 @@ SAM Light多點模式，直接輸出符合SAM Light校正用文字檔，可直�
 
 <h3 id="setting">設定</h3>
 
-![主視窗-設定](uploads/c7a84c2a7478ae57d4980a854aa55929/設定.png)
+![主視窗-設定](uploads/c7a84c2a7478ae57d4980a854aa55929/setting.jpg)
 * 影像載入尺寸功能  
 預設為x1(一倍)，可直接選取其他倍率，並在搜尋座標時系統會依照所選取之倍率提高待校正影像的像數。
 * 顯示模式功能  
@@ -87,19 +87,19 @@ SAM Light多點模式，直接輸出符合SAM Light校正用文字檔，可直�
 
 在 **MarkingMate** 中，待校正圖檔的格點座標有固定的排列方向。
 
-![MarkingMate格點法](uploads/7d5ad54724474d6191c5d586a32627a1/MarkingMate格點法.png)
+![MarkingMate格點法](uploads/7d5ad54724474d6191c5d586a32627a1/MarkingMate-grid.jpg)
 
 如果不確定雕刻出來的待校正圖檔排列方向，可在MarkingMate格點法校正內雕刻類型裡面勾選輸出文字，即可知道格
 點座標的排列順序。
 
-![雕刻類型-輸出文字](uploads/bfa8abd193dc06cda01572929c4afec4/雕刻類型-輸出文字.png)
+![雕刻類型-輸出文字](uploads/bfa8abd193dc06cda01572929c4afec4/output-text.jpg)
 
 確認格點排列方向後使用影像編輯功能將待校正圖檔轉換至正確的位置，並校正整體圖像歪斜狀況。
 
-![旋轉前](uploads/c1824f64d5deeaf038ad210989651df4/旋轉前.jpg)
+![旋轉前](uploads/c1824f64d5deeaf038ad210989651df4/before-rotary.jpg)
 >**旋轉前**
 
-![旋轉後](uploads/3762d9f520f14f91df937b277f4709b1/旋轉後.png)
+![旋轉後](uploads/3762d9f520f14f91df937b277f4709b1/after-rotary.jpg)
 >**旋轉後**
  
 圖像歪斜校正後再確認格點座標總數是否與樣本點數總和相符，若不相符請依照實際情況增減座標數目。
