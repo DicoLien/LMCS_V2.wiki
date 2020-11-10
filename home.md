@@ -25,6 +25,7 @@
 <h3 id="影像處理">影像處理</h3>
 
 ![主視窗-影像處理](uploads/d52212b39a82d796bb6308128a2fe6f0/main-imageprocess.jpg)
+
 * 載入影像  
 載入待校正影像，支援bmp jpg jpeg png 等影像格式。
 * CCD 功能  
@@ -37,6 +38,7 @@
 <h3 id="search">搜尋座標</h3>
 
 ![主視窗-搜尋座標](uploads/35f4c48956e879758f8399622e3539cb/searchcoords.jpg)
+
 * 輸入陣列數功能  
 如您的待校正圖檔的格點數為9x9=81點 ，請在陣列數內填入9即可。
 * 偵測模式功能  
@@ -51,6 +53,7 @@
 <h2 id="coords">座標</h2>
 
 ![主視窗-座標](uploads/7f0e28d3aef8773f81ebc53d8bcd2a9d/coords.jpg)
+
 * 座標列表功能  
 在點擊搜尋座標後，相關的座標紀錄會顯示在座標列表內。點選座標列表內任一座標即可在下方的放大視窗內觀看該座標的實際位置。
 * 座標控制功能  
@@ -62,6 +65,7 @@
 <h3 id="output">輸出</h3>
 
 ![主視窗-輸出](uploads/dbf983c30088809d46399d46667472c3/output.jpg)
+
 * 排列方向功能  
 可依照各家雕刻軟體需要的排列方式將座標重新排列。
 * 尺寸校正功能  
@@ -75,6 +79,7 @@ SAM Light多點模式，直接輸出符合SAM Light校正用文字檔，可直�
 <h3 id="setting">設定</h3>
 
 ![主視窗-設定](uploads/c7a84c2a7478ae57d4980a854aa55929/setting.jpg)
+
 * 影像載入尺寸功能  
 預設為x1(一倍)，可直接選取其他倍率，並在搜尋座標時系統會依照所選取之倍率提高待校正影像的像數。
 * 顯示模式功能  
@@ -89,34 +94,79 @@ SAM Light多點模式，直接輸出符合SAM Light校正用文字檔，可直�
 
 ![MarkingMate格點法](uploads/7d5ad54724474d6191c5d586a32627a1/MarkingMate-grid.jpg)
 
-如果不確定雕刻出來的待校正圖檔排列方向，可在MarkingMate格點法校正內雕刻類型裡面勾選輸出文字，即可知道格
-點座標的排列順序。
+如果不確定雕刻出來的待校正圖檔排列方向，可在 **MarkingMate** 格點法校正內雕刻類型裡面勾選輸出文字，即可知道格點座標的排列順序。
 
 ![雕刻類型-輸出文字](uploads/bfa8abd193dc06cda01572929c4afec4/output-text.jpg)
 
 確認格點排列方向後使用影像編輯功能將待校正圖檔轉換至正確的位置，並校正整體圖像歪斜狀況。
 
 ![旋轉前](uploads/c1824f64d5deeaf038ad210989651df4/before-rotary.jpg)
+
 >**旋轉前**
 
 ![旋轉後](uploads/3762d9f520f14f91df937b277f4709b1/after-rotary.jpg)
+
 >**旋轉後**
  
 圖像歪斜校正後再確認格點座標總數是否與樣本點數總和相符，若不相符請依照實際情況增減座標數目。
 
-確認各座標點位於格點中心後點選輸出頁面，選擇排列方向3，輸出模式選擇一般(支援MarkingMate)點擊完成鈕，跳出儲存視窗後按下存檔，即可完成相容於MarkingMate的校正表。 
+確認各座標點位於格點中心後點選輸出頁面，選擇排列方向3，輸出模式選擇 **一般(支援MarkingMate)** 點擊完成鈕，跳出儲存視窗後按下存檔，即可完成相容於 **MarkingMate** 的校正表。 
 
 ![markingmatecalibration](uploads/8477e807d2bb565c706c8c27f22aca1b/markingmatecalibration.jpg)
  
-完成校正表後可在MarkingMate的格點法參數輸入視窗內點選「從檔案」載入校正表，載入後點選試刻即可完成校正。  
+完成校正表後可在 **MarkingMate** 的格點法參數輸入視窗內點選「從檔案」載入校正表，載入後點選試刻即可完成校正。  
 如果對於第一次校正結果不滿意， **MarkingMate** 支援現況二次甚至三次校正，校正的精準度會逐次提高。  
 
 
 <h3 id="ezcad">北京金橙子 EzCad Excel 校正法</h3>
 
-進入EzCad內點擊下方參數按鈕，並按下鍵盤Ctrl+E鍵即可呼叫出Excel校正模式。
-產生待校正圖檔後，依序調整圖面歪斜度確認座標總數後在輸出模式中點選金橙子(EzCad)
-Excel校正，在下方填入與EzCad校正模式中相同的參數，點選完成即可產生Excel校正表。
+進入 **EzCad** 內點擊下方參數按鈕，並按下鍵盤 **Ctrl+E** 鍵即可呼叫出Excel校正模式。
+
+![Call Excel Calibration Dialog](uploads/ezcad/Call_ExcelCalDialog.jpg)
+
+勾選啟用並設定相關參數後按下**Mark Grid Line** 按鈕即可產生待校正圖檔。
+再產生待校正圖檔時請注意雷射雕刻的順序，通常第一條線為X，相對於第一條線90度的第一條縱向線為Y。
+
+![Excel Calibration First Line](uploads/ezcad/excel%20first%20line.jpg)
+
+>X 線
+
+![Excel Calibration Second Line](uploads/ezcad/excel%20first%20Y%20line.jpg)
+
+>Y 線
+
+XY兩條線所交集的第一個角落為第一點，需擺放在 **LMCS** 主畫面的左上角。
+
+![Excel Calibration Fist Corner](uploads/ezcad/excel%20first%20corner.jpg)
+
+>第一點
+
+產生待校正圖檔後，在搜尋座標頁面裡填入相對應的陣列數值。
+>如果你的校正參數為  
+X Start Coor.:-50 X End Coor.:50  X Space Dist.:5 Y Start Coor.:-50 Y End Coor.:50 Y Space Dist.:5  
+代表總校正範圍大小為100x100mm 格點距離為5 mm  
+這樣會等於 100 / 5 = 20 再加上 1 個陣列數  
+請注意，格點數只能有單數沒有雙數。
+
+
+
+在依序調整圖面歪斜度確認座標總數後在輸出模式中點選 **金橙子(EzCad)Excel校正** ，在下方填入與 **EzCad Excel校正模式** 中相同的參數，點選完成即可產生Excel校正表。
+>在產生Excel 校正表時如果出現 "The number of coordinates does not match." 代表輸入的陣列數值不對，請確認後重新輸入，否則將會輸出錯誤的校正表
+
 再將EzCad Excel裡面校正檔案(Excel)路徑指向Excel校正表的位置即可完成校正。
 
+![Excel Calibration Input Excel Table](uploads/ezcad/inputExcelCalTable.jpg)
+
 <h3 id="imark">廈門達標 iMark 格點校正法</h3>
+
+在 **iMark** 中，待校正圖檔的格點座標有固定的排列方向。
+
+![iMark Calibration](uploads/imark/imark-gridcal.jpg)
+
+如果不確定雕刻出來的待校正圖檔排列方向，可在 **iMark** 格點法校正內將切換輸出文字，即可知道格點座標的排列順序。
+
+![iMark Calibration OutPut Text](uploads/imark/imark-outputtext.jpg)
+
+由於 **iMark** 有支援 **MarkingMate** 的排列格式，在確認待校正圖檔的第一行排列順序與 **MarkingMate** 相同以後，可以在 **LMCS** 內直接將排列順序選擇為 **3** 並點選一般輸出即可。
+**LMCS** 所產生的校正表可直接被 **iMark** 導入，導入後格點法校正視窗內的XY座標會被改變，這時可再按下打標確認校正結果。
+
